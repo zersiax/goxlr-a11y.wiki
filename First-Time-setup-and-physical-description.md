@@ -10,6 +10,7 @@ With the sloped side of the unit containing the faders toward you, start on the 
 - Power supply jack
 - optical in (for connecting to a console or television)
 - USB cable connector
+
 Following these there will be a bit of empty space, followed by 4 3.5 MM jacks next to each other. These are:
 
   - line out,
@@ -26,7 +27,7 @@ Finally, we have the effects section. Directly above the censor button you will 
 
 Changing presets can be done with a series of 6 buttons which you will find above the 3 sample bank switching buttons after a small gap. And lastly, adjusting effects parameters can be done with 4 encoder knobs, arranged in a 2x2 group. These should be easy to find as they're the only knobs on the unit. The top left controls reverb gain, the bottom left controls delay, the bottom right controls formant shift while the top right controls pitch shift.
 
-### GoXLR mini physical description
+## GoXLR mini physical description
 
 TODO. If you have a GoXLR Mini and would like to contribute a description, send us a pull request!
 
